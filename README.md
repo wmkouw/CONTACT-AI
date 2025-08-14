@@ -1,2 +1,3 @@
 # CONTACT-AI
-AiNed XS Europe project on an active inference agent that learns to switch between locomotion and loco-manipulation models.
+
+Companion repo to AiNed XS Europe project on active inference agents that cautiously explore their environment by autonomously switching between locomotion and loco-manipulation.
